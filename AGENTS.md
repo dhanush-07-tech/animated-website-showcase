@@ -54,3 +54,6 @@ belong to this project, so change one only when the user asks for a different
 standard. Only Oxlint loads `tools/oxlint/`, `@cloudflare/oxlint-config`,
 `@oxlint/plugins` and `oxlint-tsgolint`, so keep them even when a tool reports
 them unused.
+
+## Salon website structure
+Keep the public salon experience in the single index route and define its visual tokens and motion in `src/styles.css`, so the one-page site stays cohesive.

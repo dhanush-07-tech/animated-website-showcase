@@ -1,0 +1,1 @@
+- [ ] Build and preview the Eddy & Joy salon website based on the uploaded reference.
